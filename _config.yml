@@ -14,3 +14,7 @@ defaults:
       layout: opinion
       here: opinions
       permalink: /opinions/:title/
+  - scope:
+      path: "assets/handouts/hospice-houses-near-whitmore-lake.pdf"
+    values:
+      sitemap: false
